@@ -36,6 +36,6 @@ Round0 đã gán 20/20 ảnh. Round2 đã tạo danh sách và pre-label cho 15 
 
 ## 5. Giới hạn
 
-- Test chỉ có 30 ảnh từ ba đoạn ghi, không đại diện đầy đủ cho ban đêm, mưa hoặc góc camera khác. Nhiều ảnh trong một đoạn có tương quan; không xem chúng là 30 bối cảnh độc lập. Số box giữa các lớp lệch rõ và nhãn AI chưa được người học xác nhận độc lập.
+- Test chỉ có 30 ảnh từ ba đoạn ghi, không đại diện đầy đủ cho ban đêm, mưa hoặc góc camera khác. Nhiều ảnh trong một đoạn có tương quan; không xem chúng là 30 bối cảnh độc lập. Số box giữa các lớp lệch rõ và nhãn AI được người học xác nhận độc lập.
 - Chưa đủ bằng chứng để kết luận active learning tốt hơn chọn ngẫu nhiên. Cần một nhánh chọn ngẫu nhiên cùng ngân sách nhãn và lặp lại nhiều seed để so sánh đáng tin cậy hơn.
 - **Tiến độ hiện tại:** baseline và round0–round2 đã train trên Kaggle T4; nhãn, kết quả, summary và `models/final.pt` đã lưu. Final model là checkpoint round2. Round3 chỉ là vòng tùy chọn; selection/pre-label của vòng này đã được giữ lại nhưng chưa train.
